@@ -11,7 +11,7 @@ import EarningsOverview from "@/components/dashboard/EarningsOverview";
 export const metadata: Metadata = {
   title: "Partner Dashboard — Prestiige",
   description: "Track your earnings, referrals, and payouts.",
-};
+  };
 
 export default function DashboardPage() {
   return (

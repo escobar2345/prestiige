@@ -41,7 +41,7 @@ export default function PartnerHero() {
 
           <div className="mt-8 flex flex-wrap gap-4 animate-fade-up animate-delay-300">
             <Link
-              href="/partner"
+              href="/signup"
               className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-cta-gradient text-brand-darker font-heading font-700 text-sm teal-glow hover:scale-105 active:scale-95 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-tealLight"
             >
               Join as a Partner

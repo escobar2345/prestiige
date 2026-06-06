@@ -75,10 +75,10 @@ export default function Services() {
             <a
               key={s.title}
               href="/book"
-              className="section-fade group relative rounded-2xl overflow-hidden border border-brand-border hover:border-brand-teal/40 transition-all duration-300 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-teal/60"
+              className="section-fade group relative overflow-hidden rounded-[22px] border border-white/12 bg-brand-card shadow-[0_18px_45px_rgba(3,17,38,0.32)] transition-all duration-300 hover:-translate-y-1 hover:border-brand-teal/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-teal/60 sm:rounded-2xl lg:shadow-none"
               style={{ transitionDelay: `${i * 70}ms` }}
             >
-              <div className="relative aspect-[3/4]">
+              <div className="relative aspect-[4/5] sm:aspect-[3/4]">
                 <Image
                   src={s.image}
                   alt={s.alt}
@@ -86,12 +86,16 @@ export default function Services() {
                   sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 16vw"
                   className="object-cover object-center transition-transform duration-500 group-hover:scale-110"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-brand-darker via-brand-darker/30 to-transparent" />
-                <div className="absolute inset-x-0 bottom-0 p-4">
-                  <p className="font-heading font-700 text-white text-sm leading-tight">
+                <div className="absolute inset-0 bg-gradient-to-t from-brand-darker via-brand-darker/45 to-transparent" />
+                <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-white/16 to-transparent" />
+                <div className="absolute left-3 top-3 rounded-full border border-white/20 bg-white/18 px-2.5 py-1 font-heading text-[10px] font-700 uppercase tracking-wide text-white shadow-sm backdrop-blur-md">
+                  Premium
+                </div>
+                <div className="absolute inset-x-2 bottom-2 rounded-2xl border border-white/12 bg-brand-darker/72 p-3 shadow-[0_12px_28px_rgba(0,0,0,0.28)] backdrop-blur-md sm:inset-x-0 sm:bottom-0 sm:rounded-none sm:border-0 sm:bg-transparent sm:p-4 sm:shadow-none sm:backdrop-blur-0">
+                  <p className="font-heading font-800 text-white text-[13px] leading-tight sm:text-sm">
                     {s.title}
                   </p>
-                  <span className="mt-1 inline-block text-brand-teal text-xs font-heading font-600 opacity-0 group-hover:opacity-100 transition-opacity">
+                  <span className="mt-2 inline-flex items-center rounded-full bg-white px-3 py-1 text-[10px] font-heading font-800 text-brand-teal shadow-sm transition-colors group-hover:bg-brand-teal group-hover:text-white sm:mt-1 sm:bg-transparent sm:px-0 sm:py-0 sm:text-xs sm:font-600 sm:text-brand-teal sm:shadow-none sm:opacity-0 sm:group-hover:bg-transparent sm:group-hover:text-brand-teal sm:group-hover:opacity-100">
                     Book now →
                   </span>
                 </div>

@@ -42,7 +42,7 @@ export default function PartnerCTA() {
           reliable income. It&apos;s free to start and takes minutes.
         </p>
         <Link
-          href="/partner"
+          href="/signup"
           className="group inline-flex items-center gap-2 px-9 py-4 rounded-full bg-cta-gradient text-brand-darker font-heading font-700 text-sm teal-glow hover:scale-105 active:scale-95 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-tealLight"
         >
           Enroll As a Partner

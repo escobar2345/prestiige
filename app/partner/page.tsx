@@ -20,7 +20,7 @@ export default function PartnerPage() {
       <Navbar
         announcement="Partner program now open — start earning this week"
         secondaryCta={{ label: "Login", href: "#enroll" }}
-        primaryCta={{ label: "Join as a Partner", href: "/partner" }}
+        primaryCta={{ label: "Join as a Partner", href: "/signup" }}
       />
       <PartnerHero />
       <PartnerAbout />
